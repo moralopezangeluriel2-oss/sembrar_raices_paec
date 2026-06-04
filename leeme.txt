@@ -1,0 +1,5 @@
+El PDF ya está en esta carpeta como:
+
+  Presentacion-Sembrar-Raices-PAEC.pdf
+
+Si el visor del navegador no lo muestra al abrir index.html con doble clic, usa "Abrir PDF en otra pestaña" o abre este archivo directamente con doble clic.
